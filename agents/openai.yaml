@@ -1,0 +1,7 @@
+interface:
+  display_name: "Running Plan Generator"
+  short_description: "Build and evolve structured 5k/10k running plans and the knowledge base behind them."
+  default_prompt: "Use $running-plan-generator to design or update a structured 5k/10k running plan."
+
+policy:
+  allow_implicit_invocation: true
