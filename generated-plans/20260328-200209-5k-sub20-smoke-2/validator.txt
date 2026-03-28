@@ -1,0 +1,9 @@
+Validation ran: true
+Command: node
+Exit code: 1
+
+STDOUT:
+
+
+STDERR:
+Error: spawnSync node EPERM

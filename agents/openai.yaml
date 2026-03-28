@@ -1,7 +1,7 @@
 interface:
   display_name: "Running Plan Generator"
-  short_description: "Build and evolve structured 5k/10k running plans and the knowledge base behind them."
-  default_prompt: "Use $running-plan-generator to design or update a structured 5k/10k running plan."
+  short_description: "Build and evolve structured 5k/10k running plans, pattern libraries, and saved plan bundles."
+  default_prompt: "Use $running-plan-generator to design or update a structured 5k/10k running plan, choose a Daniels weekly pattern family, and save plan.json plus plan.md to a generated-plans bundle."
 
 policy:
   allow_implicit_invocation: true

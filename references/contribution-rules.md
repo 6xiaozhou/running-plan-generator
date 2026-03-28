@@ -58,6 +58,23 @@ Each workout card must include:
 - Adjustment or substitution rule
 - Source notes
 
+## Adding a new plan-pattern file
+
+Create a file under `references/plan-patterns/`.
+
+Each plan-pattern file should include:
+
+- Pattern id
+- Best-fit athlete and goal
+- Training frequency
+- Phase
+- Weekly shape or slot order
+- Preferred workout-card mapping
+- Progression or next-pattern note
+- Source notes
+
+Use plan-pattern files for week-level composition, not for generic theory.
+
 ## Source hygiene
 
 Every new knowledge unit must distinguish:
@@ -72,9 +89,37 @@ This prevents the assistant from presenting house rules as universal truth.
 - Add `goals/half-marathon-finish.md`
 - Add a new threshold workout card to `workout-library/threshold.md`
 - Add `methodologies/polarized.md`
+- Add `plan-patterns/daniels-5day.md`
 
 ## Bad extension examples
 
 - Add a giant mixed note containing goals, workouts, and philosophy in one file
 - Copy a full article into the knowledge base
 - Add a new file without updating routing when routing should change
+- Put detailed weekly-pattern knowledge only inside a goal file when it should be reusable across goals
+
+## Adding product-learning artifacts
+
+When a real interaction reveals a failure mode:
+
+- copy the raw artifact into `references/evals/<date-slug>/` using portable file names
+- encode the derived lesson in the smallest operational file
+- update `sources.md` if that artifact materially changed the skill
+- do not copy the entire postmortem into `SKILL.md`
+
+## Promoting lessons into runtime rules
+
+Promote a lesson from `references/evals/` into runtime guidance only when at least one of these is true:
+
+- it is a recurring failure mode
+- it is severe enough that one occurrence is already product-critical
+- it can be expressed as a concise operational rule
+- it can be checked by a validator or route guard
+
+If a lesson is too anecdotal, too long, or too specific to one interaction, keep it in `references/evals/` and do not promote it into runtime files.
+
+When promoting a lesson:
+
+- prefer a small change to `routing-rules.md`, `intake-schema.md`, `output-spec.md`, or a validator script
+- avoid adding narrative case studies to runtime files
+- keep raw artifacts maintenance-only

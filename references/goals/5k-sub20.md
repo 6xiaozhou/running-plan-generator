@@ -65,6 +65,18 @@ For `5 days/week`:
 
 - Add aerobic support before adding more quality
 
+For `6+ days/week`:
+
+- Prefer a true `Q1 / Q2 / Q3` rhythm with easy support days between quality anchors
+- Use the high-frequency Daniels pattern family instead of forcing a four-day template to scale up
+
+Pattern hint:
+
+- `3 days/week` -> start from `D3-5K-*`
+- `4 days/week` -> start from `D4-5K-*`
+- `5 days/week` -> start from `D5-5K-*`
+- `6+ days/week` -> start from `DHF-5K-*`
+
 ## Common failure modes
 
 - Too much threshold and interval volume at the same time

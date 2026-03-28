@@ -1,0 +1,46 @@
+{
+  "created_at": "2026-03-28T12:09:32.985Z",
+  "slug": "5k-sub20-smoke-4",
+  "bundle_dir": "D:\\workspace\\knowledge hub\\杂项\\方法以及规划\\26年个人工作计划\\跑步训练计划\\skills\\running-plan-generator\\generated-plans\\20260328-200932-5k-sub20-smoke-4",
+  "plan_summary": {
+    "plan_mode": "detailed-plan",
+    "goal": {
+      "distance": "5k",
+      "target": "sub-20",
+      "goal_date": "2026-11-15"
+    },
+    "athlete": {
+      "available_days_per_week": 4,
+      "current_weekly_km": 42
+    },
+    "pattern_selection": {
+      "family": "daniels-4day",
+      "pattern_ids": [
+        "D4-5K-EQ-A"
+      ],
+      "variation_rule_ids": [
+        "VR-01"
+      ],
+      "source_files": [
+        "references/plan-patterns/daniels-4day.md",
+        "references/plan-patterns/variation-and-progression.md"
+      ]
+    }
+  },
+  "output_files": {
+    "plan_json": "D:\\workspace\\knowledge hub\\杂项\\方法以及规划\\26年个人工作计划\\跑步训练计划\\skills\\running-plan-generator\\generated-plans\\20260328-200932-5k-sub20-smoke-4\\plan.json",
+    "plan_md": "D:\\workspace\\knowledge hub\\杂项\\方法以及规划\\26年个人工作计划\\跑步训练计划\\skills\\running-plan-generator\\generated-plans\\20260328-200932-5k-sub20-smoke-4\\plan.md",
+    "audit_md": null,
+    "validator_txt": "D:\\workspace\\knowledge hub\\杂项\\方法以及规划\\26年个人工作计划\\跑步训练计划\\skills\\running-plan-generator\\generated-plans\\20260328-200932-5k-sub20-smoke-4\\validator.txt"
+  },
+  "source_files": {
+    "plan_json": "D:\\workspace\\knowledge hub\\杂项\\方法以及规划\\26年个人工作计划\\跑步训练计划\\skills\\running-plan-generator\\generated-plans\\20260328-200209-5k-sub20-smoke-2\\plan.json",
+    "plan_md": "D:\\workspace\\knowledge hub\\杂项\\方法以及规划\\26年个人工作计划\\跑步训练计划\\skills\\running-plan-generator\\generated-plans\\20260328-200209-5k-sub20-smoke-2\\plan.md",
+    "audit_md": null
+  },
+  "validation": {
+    "ran": true,
+    "ok": true,
+    "exit_code": 0
+  }
+}

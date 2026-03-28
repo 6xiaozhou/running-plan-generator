@@ -1,0 +1,21 @@
+{
+  "created_at": "2026-03-28T12:06:41.803Z",
+  "slug": "5k-sub20-smoke-3",
+  "bundle_dir": "D:\\workspace\\knowledge hub\\杂项\\方法以及规划\\26年个人工作计划\\跑步训练计划\\skills\\running-plan-generator\\generated-plans\\20260328-200641-5k-sub20-smoke-3",
+  "output_files": {
+    "plan_json": "D:\\workspace\\knowledge hub\\杂项\\方法以及规划\\26年个人工作计划\\跑步训练计划\\skills\\running-plan-generator\\generated-plans\\20260328-200641-5k-sub20-smoke-3\\plan.json",
+    "plan_md": "D:\\workspace\\knowledge hub\\杂项\\方法以及规划\\26年个人工作计划\\跑步训练计划\\skills\\running-plan-generator\\generated-plans\\20260328-200641-5k-sub20-smoke-3\\plan.md",
+    "audit_md": null,
+    "validator_txt": "D:\\workspace\\knowledge hub\\杂项\\方法以及规划\\26年个人工作计划\\跑步训练计划\\skills\\running-plan-generator\\generated-plans\\20260328-200641-5k-sub20-smoke-3\\validator.txt"
+  },
+  "source_files": {
+    "plan_json": "D:\\workspace\\knowledge hub\\杂项\\方法以及规划\\26年个人工作计划\\跑步训练计划\\skills\\running-plan-generator\\generated-plans\\20260328-200209-5k-sub20-smoke-2\\plan.json",
+    "plan_md": "D:\\workspace\\knowledge hub\\杂项\\方法以及规划\\26年个人工作计划\\跑步训练计划\\skills\\running-plan-generator\\generated-plans\\20260328-200209-5k-sub20-smoke-2\\plan.md",
+    "audit_md": null
+  },
+  "validation": {
+    "ran": true,
+    "ok": true,
+    "exit_code": 0
+  }
+}

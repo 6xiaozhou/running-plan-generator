@@ -1,0 +1,90 @@
+{
+  "plan_mode": "detailed-plan",
+  "goal": {
+    "distance": "5k",
+    "target": "sub-20",
+    "goal_date": "2026-11-15"
+  },
+  "athlete": {
+    "current_weekly_km": 42,
+    "current_long_run_km": 14,
+    "available_days_per_week": 4,
+    "injury_status": "none"
+  },
+  "pace_strategy": {
+    "training_anchor": "current",
+    "current_anchor_source": "5k time trial 20:45 on 2026-03-01",
+    "goal_pace_unlock_week": 8,
+    "unlock_condition": "5k test <= 20:20",
+    "fallback": "Keep quality work anchored to current fitness."
+  },
+  "pattern_selection": {
+    "family": "daniels-4day",
+    "pattern_ids": ["D4-5K-EQ-A"],
+    "variation_rule_ids": ["VR-01"],
+    "source_files": [
+      "references/plan-patterns/daniels-4day.md",
+      "references/plan-patterns/variation-and-progression.md"
+    ]
+  },
+  "assumptions": [
+    "Weather-specific pace adjustments omitted in this smoke test."
+  ],
+  "weeks": [
+    {
+      "week": 1,
+      "phase": "early-quality",
+      "target_total_km": 42,
+      "sessions": [
+        {
+          "day": "Tue",
+          "type": "R",
+          "name": "10 x 200 m repetition",
+          "distance_km": 9,
+          "quality": true,
+          "is_optional": false,
+          "counts_toward_total": true,
+          "quality_km": 2,
+          "warmup_km": 3,
+          "cooldown_km": 2,
+          "recovery_km": 2,
+          "pace_anchor": "current"
+        },
+        {
+          "day": "Thu",
+          "type": "E",
+          "name": "Easy support with strides",
+          "distance_km": 8,
+          "quality": false,
+          "is_optional": false,
+          "counts_toward_total": true,
+          "pace_anchor": "effort"
+        },
+        {
+          "day": "Sat",
+          "type": "T",
+          "name": "Threshold finish",
+          "distance_km": 11,
+          "quality": true,
+          "is_optional": false,
+          "counts_toward_total": true,
+          "quality_km": 2,
+          "warmup_km": 7,
+          "cooldown_km": 2,
+          "recovery_km": 0,
+          "pace_anchor": "current"
+        },
+        {
+          "day": "Sun",
+          "type": "E",
+          "name": "Long run",
+          "distance_km": 14,
+          "quality": false,
+          "is_optional": false,
+          "counts_toward_total": true,
+          "pace_anchor": "effort"
+        }
+      ]
+    }
+  ]
+}

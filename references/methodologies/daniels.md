@@ -64,6 +64,18 @@ Evidence-backed:
 - Refresh VDOT or equivalent training anchors from an accurate recent race result or time trial.
 - Approximate update cadence of every `4-6 weeks` is reasonable when fitness is changing.
 
+## Current vs goal pace anchoring
+
+Evidence-backed principle:
+
+- Daniels-style paces are derived from the athlete's current demonstrated ability, not from the desired goal time alone.
+
+Skill guardrails:
+
+- Anchor day-to-day `T`, `I`, and `R` work to the current training anchor unless the athlete earns an update from a recent result, time trial, or explicit checkpoint.
+- Goal pace can appear in a 5k/10k plan as a race objective, a late rehearsal, or a post-checkpoint progression, but it should not silently replace current training paces early in the cycle.
+- If goal pace is introduced in training, define the checkpoint that unlocks it and the fallback if that checkpoint is missed.
+
 ## Skill-default phase structure
 
 This skill currently uses a four-part Daniels-style progression for recreational 5k/10k plans:
@@ -74,6 +86,18 @@ This skill currently uses a four-part Daniels-style progression for recreational
 4. Taper / peak
 
 This is a skill default, not a universal Daniels law.
+
+## Concrete schedule reference
+
+Use `../local-project-sources/丹尼尔斯5_10km训练计划与课表.md` when the task needs:
+
+- Daniels-style Q1/Q2/Q3 weekly structure
+- concrete phase templates instead of only macro guidance
+- richer 5k/10k weekly variation with explicit sample schedules
+
+Treat that file as a local plan-pattern reference, not as universal evidence.
+
+For runtime-friendly composition, prefer the curated files under `../plan-patterns/` first, and fall back to the local source when more concrete sample schedules are still needed.
 
 ## When to bias session selection
 
@@ -131,3 +155,4 @@ Skill defaults:
 
 - The four-part plan structure
 - The exact bias rules above
+- The checkpoint-based guardrail for introducing goal pace into training

@@ -12,6 +12,7 @@ Collect these fields if possible:
 - Current fitness anchor:
   - recent race result or time trial
   - or recent workout indicators if no race exists
+  - or clearly labeled effort-based guidance if no performance result exists
 - Current consistent weekly volume:
   - typical weekly km over the last 3-6 weeks
   - current longest run
@@ -32,27 +33,49 @@ Collect these fields if possible:
 - Surface and terrain
 - Recent interruption due to illness, travel, or races
 
+## Output tiers
+
+Use one of these two plan modes:
+
+- `provisional-framework`
+  - Use when one or more hard blockers remain.
+  - Give phase logic, weekly pattern, and missing-input questions.
+  - Still produce a structured framework object before prose.
+  - Do not emit a fully executable week-by-week schedule with fixed daily prescriptions.
+- `detailed-plan`
+  - Use only when hard blockers are resolved.
+  - Produce a structured detailed-plan object before prose.
+  - A detailed plan should be structurally complete enough to validate.
+
 ## Hard blockers vs soft blockers
 
 Hard blockers:
 
 - Unknown goal distance
-- Unknown current training frequency
+- Unknown goal type or target
 - Unknown current weekly volume
+- Unknown current training frequency or available training days
+- Unknown injury or pain status
+- No usable current fitness anchor at all
 
 Soft blockers:
 
-- No recent race result
 - No exact goal date
 - No pace zones
 - No weather details
+- No exact recent race result when effort-based guidance is still usable
 
-If soft blockers remain, generate with labeled assumptions.
+If hard blockers remain, produce only a `provisional-framework`.
+
+If only soft blockers remain, generate with labeled assumptions.
+
+Both modes should still create a structured artifact, even when the final answer is mainly markdown.
 
 ## Minimal intake object
 
 ```json
 {
+  "plan_mode": "detailed-plan",
   "goal_distance": "5k",
   "goal_type": "sub-20",
   "goal_date": "2026-11-15",
@@ -78,6 +101,7 @@ If soft blockers remain, generate with labeled assumptions.
 If the user does not specify:
 
 - Preferred methodology: default to Daniels
-- Pace anchors: use recent race or time-trial data; otherwise use effort/zone guidance
+- Pace anchors: use recent race or time-trial data; otherwise use effort/zone guidance with lower confidence
 - Fifth run: treat as optional aerobic support rather than mandatory
 - Strength training: assume optional unless the user requests integration
+- Never infer a fixed weekly training frequency from a nice-looking template alone
